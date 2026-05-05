@@ -171,3 +171,18 @@ python script.py
 This project demonstrates how computer vision and OCR can be combined to transform unstructured image data into structured, usable formats, enabling automation and reducing manual effort.
 
 ---
+
+## 👨‍💻 Author
+
+**Kiran**
+
+---
+
+## 📌 Note
+
+This project was developed as part of an **AI/ML Developer Internship** technical assignment to demonstrate skills in:
+
+- AI integration
+- Backend development
+- System design
+- Problem solving
